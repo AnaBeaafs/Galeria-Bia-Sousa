@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin — Galeria Virtual | Bia Sousa</title>
+  <link rel="stylesheet" href="../assets/css/galeria.css" />
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml" />
+</head>
+<body class="page-with-footer">
+  <!-- Login -->
+  <div class="login-wrap" id="tela-login">
+    <div class="login-card">
+      <h1>Área Administrativa</h1>
+      <p class="sub">Firebase · Auth + Firestore + Storage</p>
+      <div class="login-erro" id="erro" role="alert"></div>
+      <form id="form-login" autocomplete="on">
+        <div class="form-grupo">
+          <label class="form-label" for="email">E-mail</label>
+          <input class="form-input" type="email" id="email" name="email" required autocomplete="username" placeholder="seu@email.com" />
+        </div>
+        <div class="form-grupo">
+          <label class="form-label" for="senha">Senha</label>
+          <input class="form-input" type="password" id="senha" name="senha" required autocomplete="current-password" placeholder="••••••••" />
+        </div>
+        <button type="submit" class="btn-primario" style="width:100%;justify-content:center;padding:14px;margin-top:8px">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Painel -->
+  <div class="admin-layout escondido" id="painel">
+    <aside class="admin-sidebar">
+      <div class="marca">GALERIA · BIA</div>
+      <nav class="admin-nav">
+        <a href="#" class="ativo" data-page="dashboard">Dashboard</a>
+        <a href="#" data-page="galerias">Galerias</a>
+        <a href="#" data-page="clientes">Clientes</a>
+        <a href="#" id="btn-sair" style="margin-top:auto;opacity:.55">Sair</a>
+      </nav>
+    </aside>
+    <div class="admin-main" id="conteudo"></div>
+  </div>
+
+  <footer class="site-footer">
+    <strong>Bia Sousa</strong> | Web &amp; Social Media Designer — Todos os direitos reservados 2026
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-storage-compat.js"></script>
+  <script src="../assets/js/firebase-config.js"></script>
+  <script src="../assets/js/admin.js"></script>
+</body>
+</html>
